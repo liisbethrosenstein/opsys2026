@@ -2,14 +2,14 @@
 
 # 11.1
 
-              Network	         Netmask	       Broadcast
+            	         	      
 	
-ruuter1	eth1	192.168.49.0	 255.255.255.0   	192.168.49.255
+ruuter1	eth1 Network: 192.168.49.0	Netmask: 255.255.255.0    Broadcast: 192.168.49.255
 
-ruuter2	eth0	192.168.49.0	 255.255.255.0	  192.168.49.255
-<br>ruuter2	eth1	192.168.50.64	 255.255.255.192 	192.168.50.127
+ruuter2	eth0 Network: 192.168.49.0	Netmask: 255.255.255.0	 Broadcast: 192.168.49.255
+<br>ruuter2	eth1 Network: 192.168.50.64	Netmask: 255.255.255.192  Broadcast: 192.168.50.127
 
-klient	eth0  192.168.50.64	 255.255.255.192	 192.168.50.127
+klient	eth0 Network: 192.168.50.64	Netmask: 255.255.255.192	 Broadcast: 192.168.50.127
 
 
 <img width="714" height="514" alt="Screenshot 2026-12-01 160810" src="https://github.com/user-attachments/assets/e67946e7-df2e-4c4f-8a8c-5899e4f07ce1" />
