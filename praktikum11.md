@@ -2,6 +2,21 @@
 
 # 11.1
 
+              Network	         Netmask	       Broadcast
+	
+ruuter1	eth1	192.168.49.0	 255.255.255.0   	192.168.49.255
+
+ruuter2	eth0	192.168.49.0	 255.255.255.0	  192.168.49.255
+<br>ruuter2	eth1	192.168.50.64	 255.255.255.192 	192.168.50.127
+
+klient	eth0  192.168.50.64	 255.255.255.192	 192.168.50.127
+
+
+<img width="714" height="514" alt="Screenshot 2026-12-01 160810" src="https://github.com/user-attachments/assets/e67946e7-df2e-4c4f-8a8c-5899e4f07ce1" />
+<img width="714" height="532" alt="Screenshot 2026-12-01 160315" src="https://github.com/user-attachments/assets/6e888195-f769-497d-ad57-2e4c561f8809" />
+<img width="803" height="580" alt="Screenshot 2026-12-01 155956" src="https://github.com/user-attachments/assets/9f29c857-e3e8-4ea3-92bb-209661542fb2" />
+
+
 # 11.2
 <img width="622" height="576" alt="Screenshot 2026-12-01 163314" src="https://github.com/user-attachments/assets/c71fcbae-9bd1-4b2a-858e-a55675a3dac8" />
 <img width="653" height="602" alt="Screenshot 2026-12-01 163409" src="https://github.com/user-attachments/assets/b72292c0-465f-4e3c-8234-430643b27413" />
