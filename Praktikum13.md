@@ -3,6 +3,7 @@
 # 13.1-13.3
 ```
 #!/bin/sh
+echo "Tere, $1"
 read -p "Sisesta nimi: " nimi
 read -p "Sisesta eriala: " eriala
 read -p "Sisesta matriklinumber: " matrikkel
@@ -11,7 +12,8 @@ echo "Nimi: $nimi"
 echo "Eriala: $eriala"
 echo "Matriklinumber: $matrikkel"
 ```
-<img width="1044" height="606" alt="image" src="https://github.com/user-attachments/assets/2bf79fbf-01ba-41dc-a99a-b7a89f322c60" />
+<img width="1372" height="999" alt="image" src="https://github.com/user-attachments/assets/090bd416-b287-4022-8d8e-77a2e47aa8af" />
+
 
 
 # 13.4
