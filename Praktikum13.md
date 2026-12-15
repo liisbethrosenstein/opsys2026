@@ -27,6 +27,9 @@ do
 done
 ```
 
+<img width="1310" height="757" alt="image" src="https://github.com/user-attachments/assets/ea17e3df-25e6-455e-9847-94bf0d51cacb" />
+
+
 # 13.5
 
 ```
