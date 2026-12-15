@@ -11,6 +11,7 @@ echo "Nimi: $nimi"
 echo "Eriala: $eriala"
 echo "Matriklinumber: $matrikkel"
 ```
+<img width="1044" height="606" alt="image" src="https://github.com/user-attachments/assets/2bf79fbf-01ba-41dc-a99a-b7a89f322c60" />
 
 
 # 13.4
