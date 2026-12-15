@@ -25,3 +25,29 @@ do
         esac
 done
 ```
+
+# 13.5
+
+```
+#!/bin/bash
+
+
+if [ -z "$1" ]; then
+    echo "Kasutus: $0 protsessi_nimi"
+    exit 1
+fi
+
+IFS=$'\n'
+
+
+for line in $(ps -A)
+do
+    pid=$(echo " $line" | tr -s ' ' | cut -d ' ' -f2)
+    nimi=$(echo " $line" | tr -s ' ' | cut -d ' ' -f5)
+
+    if [ "$nimi" = "$1" ]; then
+        echo "PID: $pid  Nimi: $nimi"
+    fi
+done
+
+```
