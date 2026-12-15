@@ -78,3 +78,11 @@ aste "$1" "$2"
 <img width="1314" height="730" alt="image" src="https://github.com/user-attachments/assets/81073851-ab5a-4189-b257-02922a7bb313" />
 
 
+# 13.7
+<img width="1900" height="962" alt="image" src="https://github.com/user-attachments/assets/dd071ebb-79c0-4a40-8f7d-0b3a6a38869f" />
+<img width="1913" height="1114" alt="image" src="https://github.com/user-attachments/assets/cbfbf549-3b5e-4d17-be2c-e9b0cc826d8d" />
+<img width="669" height="643" alt="image" src="https://github.com/user-attachments/assets/805482c7-eb81-499b-ba0f-4410013c3d26" />
+
+
+
+
