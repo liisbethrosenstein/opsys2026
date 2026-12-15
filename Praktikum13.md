@@ -1,4 +1,5 @@
 # PRAKTIKUM 13
+Praktikumis harjutasin Linuxis skriptide loomist. Sain parema ülevaate, miks AI poolt tehtud koodist peaks päriselt aru saama ja mida seal kontrollima peab.
 
 # 13.1-13.3
 ```
