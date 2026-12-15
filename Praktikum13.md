@@ -56,3 +56,25 @@ done
 
 ```
 <img width="1052" height="604" alt="image" src="https://github.com/user-attachments/assets/ad685187-bf94-4353-8e55-1a154850dc00" />
+
+# 13.6
+
+```
+aste() {
+        nr1=$1
+        nr2=$2
+        nr=1
+        while [ "$nr2" -gt 0 ]
+        do
+                nr=$((nr1*nr))
+                nr2=$((nr2-1))
+        done
+        echo $nr
+}
+
+aste "$1" "$2"
+
+```
+<img width="1314" height="730" alt="image" src="https://github.com/user-attachments/assets/81073851-ab5a-4189-b257-02922a7bb313" />
+
+
