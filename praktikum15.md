@@ -3,7 +3,9 @@ Selles praktikumis tegin pilve Windowsi virtuaalmasina ja ühendusin sellega oma
 # 15.1
 
 <img width="683" height="305" alt="Screenshot 2026-12-29 150921" src="https://github.com/user-attachments/assets/82cdb44d-861d-4d06-abb5-084b14f35d13" />
+
 # 15.2
+
 <img width="766" height="368" alt="Screenshot 2026-12-29 150957" src="https://github.com/user-attachments/assets/3592bcb3-9016-47c5-b573-290bfe4a17e8" />
 
 # 15.3
